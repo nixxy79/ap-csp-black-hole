@@ -1,11 +1,7 @@
-# Black Hole Simulation
+# Black Hole Simulator
 
-An interactive JavaScript/p5.js visualization originally written for AP Computer Science Principles.
+My AP Computer Science Principles project, written in JavaScript using p5.js.
 
-Click and drag on the canvas to create a planet and set its initial velocity; release to initiate motion. The model uses an inverse-square gravitational acceleration, includes artificial drag, and expands the central black hole's displayed radius as planets are absorbed. This is a simplified Newtonian visualization, not a general-relativistic black hole simulation.
+Click and drag to place a planet and set its initial velocity. The planets move under Newtonian gravity, with artificial drag, and the black hole grows as it absorbs them.
 
-## Run locally
-
-Open `index.html` in a browser with an Internet connection to load p5.js.
-
-`sketch.js` is the original project code extracted from the submitted code PDF. The HTML wrapper and README were added for repository usability.
+Open `index.html` in a browser to run it. The original JavaScript is in `sketch.js`.
